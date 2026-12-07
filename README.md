@@ -1,6 +1,6 @@
 # Basic 10 Astra approach baseline
 
-[Browse the frozen source](../../tree/baseline/basic10-20261205) · [中文说明](../../blob/baseline/basic10-20261205/README.zh-CN.md)
+[Browse the frozen source](https://github.com/rascal-yang/20261205_basic10_astra_approach/tree/baseline/basic10-20261205) · [中文说明](https://github.com/rascal-yang/20261205_basic10_astra_approach/blob/baseline/basic10-20261205/README.zh-CN.md)
 
 Source snapshot for experiment `20261205_0013_basic10_astra_approach`, covering Astra approach editing and revision, fixed-command G placement, and continuous GRPO rescue.
 
