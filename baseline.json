@@ -1,0 +1,41 @@
+{
+  "experiment_id": "20261205_0013_basic10_astra_approach",
+  "source_workspace_path": "experiments/2026-12/05/20261205_0013_basic10_astra_approach",
+  "frozen_contract_sha256": "78f73ea0f8a65b4d1914b8d2e28ced7deb8e3453d958b5fde789e18b240b99b7",
+  "recorded_source_hashes_sha256": "adb9035b944552dcd994e9de9bb5e08ddaf2bb481b47bf2c377ddbcfa80da029",
+  "workflow": [
+    "Astra first attempt",
+    "Measured Astra revision",
+    "Fixed-command G placement",
+    "Eligible continuous GRPO rescue",
+    "Independent exact replay"
+  ],
+  "runtime": {
+    "profile_id": "humano-sonic-1.0-cpu-trt10.13-ort1.23.2",
+    "versions": {
+      "onnxruntime": "1.23.2",
+      "tensorrt": "10.13.0.35",
+      "mujoco": "3.3.6",
+      "gear_sonic": "0.1.0"
+    },
+    "sonic_version": "1.0",
+    "model_sha256": {
+      "policy/release/model_encoder.onnx": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3",
+      "policy/release/model_decoder.onnx": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed",
+      "planner/target_vel/V2/planner_sonic.onnx": "39b553e197f62f077975ba38512bc04781a3fc37c2af7c6756e04629f760edea"
+    },
+    "actual_session_providers": {
+      "policy/release/model_encoder.onnx": [
+        "CPUExecutionProvider"
+      ],
+      "policy/release/model_decoder.onnx": [
+        "CPUExecutionProvider"
+      ],
+      "planner/target_vel/V2/planner_sonic.onnx": [
+        "CPUExecutionProvider"
+      ]
+    },
+    "tensorrt_used_for_sonic_inference": false
+  },
+  "planner_model": "gpt-6.2-astra"
+}
